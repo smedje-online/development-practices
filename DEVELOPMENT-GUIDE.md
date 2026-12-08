@@ -148,7 +148,7 @@ CLI commands, arguments and configuration keys remain in English. Keep user-faci
 
 ## 12. Maintenance and evolution
 
-Maintain shared practices in `smedje/development-practices`. Use practical experience to propose improvements: describe the problem encountered and the effect of the proposed change. Once a change is agreed, keep the guide, affected supporting material and change history consistent.
+Maintain shared practices in `smedje-online/development-practices`. Use practical experience to propose improvements: describe the problem encountered and the effect of the proposed change. Once a change is agreed, keep the guide, affected supporting material and change history consistent.
 
 ### Versioning the shared standards
 

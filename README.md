@@ -1,6 +1,6 @@
 # Smedje Development Practices
 
-**Documentation version: 0.1.0 (unreleased).** This repository, `smedje/development-practices`, is the shared reference for planning, implementing, reviewing and accepting changes across Smedje projects. It is hosted on Codeberg; the practices can be used with any Git host.
+**Documentation version: 0.1.0 (unreleased).** This repository, `smedje-online/development-practices`, is the shared reference for planning, implementing, reviewing and accepting changes across Smedje projects. It is hosted on GitHub; the practices can be used with any Git host.
 
 Smedje is the organization. Its Inator product family includes Assignment-Inator (`assignment-inator`), Portfolio-Inator (`portfolio-inator`) and PDF-Convert-Inator (`pdf-convert-inator`). Glimt (`glimt`) and Stak (`stak`) are independent Smedje projects outside that family. The same practices apply to all of them; each product keeps its own technology stack, architecture and release cycle.
 
