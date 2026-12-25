@@ -105,6 +105,10 @@ Distinguish executed checks (with their results), checks planned for later and c
 
 Critical and Major findings must normally be resolved before approval. Explicitly document any accepted deviation, including what the product owner accepted and why.
 
+### Development Practices Feedback
+
+At iteration close, consider what worked, what caused avoidable work and what other Smedje projects could learn. Check the [shared improvement backlog](planning/IMPROVEMENT_BACKLOG.md) for a related proposal. Add evidence to an existing entry or record a new proposal when a lesson applies across projects. Keep product fixes in their project. A brief note or an existing ID is enough for the iteration record. No separate report is needed when there is nothing to share.
+
 ## 10. Git and release practices
 
 Use Git. Keep the branching strategy simple and proportionate to risk: work on the main line can suffice for a small change; a separate branch can isolate work that needs it. Topic branches, CI/CD and release automation are optional. No hosting platform or platform-specific workflow is required.
@@ -151,6 +155,8 @@ CLI commands, arguments and configuration keys remain in English. Keep user-faci
 Maintain shared practices in `smedje-online/development-practices`. Use practical experience to propose improvements: describe the problem encountered and the effect of the proposed change. Once a change is agreed, keep the guide, affected supporting material and change history consistent.
 
 ### Versioning the shared standards
+
+Use the [improvement backlog](planning/IMPROVEMENT_BACKLOG.md) to track observations, evaluation and decisions. A backlog entry alone creates no requirement. Apply the approval and version rules below when incorporating a proposal into this guide.
 
 The standards follow Semantic Versioning. The initial documentation version is `0.1.0`, in the pre-1.0.0 development phase. Version `1.0.0` marks the first stable release of the standards.
 

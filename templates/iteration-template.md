@@ -21,3 +21,4 @@ Select the level and adapt the sections to it using the [development guide](../D
 
 - **Review conclusion:** [Reviewer's recommendation, supporting evidence and outstanding findings.]
 - **Product owner decision:** [Record the decision when made, including any explicitly accepted deviations and reasons.]
+- **Development Practices Feedback:** What could other projects learn? Link a [shared proposal](../planning/IMPROVEMENT_BACKLOG.md) by ID or briefly note that nothing new arose.
