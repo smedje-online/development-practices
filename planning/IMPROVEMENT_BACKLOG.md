@@ -22,9 +22,12 @@ Initial entries recorded 25 December 2026. A dash means no decision or version h
 - **Origin:** Glimt 0.4B, planning and reviews through R2.
 - **Observation:** Useful lessons remained scattered across project discussions. Guide §12 already invites suggestions but provides no shared register.
 - **Proposed improvement:** Connect a brief closing question in §9 and the iteration template to this register. Try it on Glimt and check whether another project can reuse the evidence without duplicating it.
-- **Status:** Evaluating
-- **Resolution:** Lars agreed to establish the mechanism on 25 December 2026. This first implementation awaits independent review and acceptance.
-- **Introduced in:** —
+- **Status:** Implemented
+- **Resolution:** Lars agreed to establish the mechanism on 25 December 2026. On 27 December 2026, Lars accepted the implementation and all three dispositions after independent review of `2f7f98c` (Approved with observations).
+- **Introduced in:** 0.1.0 (unreleased, version classification pending).
+- **FIND-01 (Minor, deferred):** Resolve version classification during the standards release discussion because the initial baseline remains unreleased.
+- **FIND-02 (Minor, accepted):** Preserve the R2 status in DP-IMP-008 as a dated observation. Append later evidence separately.
+- **FIND-03 (Suggestion, deferred):** Address relative links in copied templates when discussing versioned assignments.
 
 ### DP-IMP-001 — Keep related work together with internal checkpoints
 
