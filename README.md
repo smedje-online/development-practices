@@ -15,4 +15,5 @@ Start with the [development guide](DEVELOPMENT-GUIDE.md), the authoritative sour
 | [Review remediation prompt](templates/review-remediation.md) | Request focused corrections after independent review. |
 | [Example](examples/README.md) | See how to specify and check a small documentation change. |
 | [Assistant instructions](AGENTS.md) | Make changes to this standards repository. |
+| [Improvement backlog](planning/IMPROVEMENT_BACKLOG.md) | Record lessons from projects and follow proposals through evaluation and adoption. |
 | [Changelog](CHANGELOG.md) | See what changed in the documentation set. |
