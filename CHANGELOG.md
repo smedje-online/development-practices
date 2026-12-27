@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased — 0.1.0
+## Unreleased
+
+## 0.1.0
 
 - Added a shared improvement backlog and a feedback step at iteration close. The initial Glimt proposals await evaluation.
 - Added the initial shared development guide for Smedje projects, covering the path from iteration planning through implementation, independent review, acceptance and release.
